@@ -1,0 +1,6 @@
+services:
+  medical-ai:
+    build: .
+    container_name: medical-ai
+    ports:
+      - "5000:5000"
